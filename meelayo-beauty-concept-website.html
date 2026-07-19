@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meelayo Beauty Concept | Unisex Hair Salon & Spa in Ibadan</title>
+<meta name="description" content="Meelayo Beauty Concept — affordable, welcoming unisex hair salon and spa in Ibadan, Oyo State. Haircuts, styling, braiding, manicure & pedicure for him and her.">
+<meta property="og:title" content="Meelayo Beauty Concept | Unisex Hair Salon & Spa in Ibadan">
+<meta property="og:description" content="Affordable, welcoming unisex hair salon and spa in Ibadan. Book on WhatsApp today.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --purple: #6E2594;
+    --purple-light: #9B4FC4;
+    --purple-dark: #24102F;
+    --purple-deep: #170A20;
+    --gold: #D9A94E;
+    --gold-light: #F1D48B;
+    --magenta: #C23574;
+    --cream: #FBF6FB;
+    --cream-2: #F3E9F3;
+    --ink: #221626;
+    --ink-soft: #4B3A52;
+    --radius: 14px;
+    --maxw: 1180px;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Manrope', sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Bodoni Moda', serif;
+    font-weight:600;
+    line-height:1.15;
+    letter-spacing:0.2px;
+  }
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  ul{list-style:none;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+  section{position:relative;}
+  .eyebrow{
+    font-family:'Manrope', sans-serif;
+    font-weight:700;
+    font-size:12.5px;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    color:var(--magenta);
+    display:inline-block;
+    margin-bottom:14px;
+  }
+  .shine-text{
+    background:linear-gradient(100deg, var(--gold) 10%, var(--gold-light) 35%, var(--gold) 55%, var(--gold-light) 75%, var(--gold) 95%);
+    background-size:250% auto;
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:var(--gold);
+    animation:shineSweep 6s linear infinite;
+  }
+  @keyframes shineSweep{
+    0%{background-position:0% center;}
+    100%{background-position:250% center;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .shine-text{animation:none;}
+    *{scroll-behavior:auto !important;}
+  }
+
+  /* Buttons */
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    padding:14px 28px;
+    border-radius:999px;
+    font-weight:700;
+    font-size:15px;
+    border:none;
+    cursor:pointer;
+    position:relative;
+    overflow:hidden;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .btn:focus-visible{outline:3px solid var(--gold-light); outline-offset:3px;}
+  .btn-primary{
+    background:linear-gradient(120deg, var(--magenta), var(--purple));
+    color:#fff;
+    box-shadow:0 10px 24px -8px rgba(194,53,116,.55);
+  }
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 14px 30px -8px rgba(194,53,116,.65);}
+  .btn-primary::after{
+    content:"";
+    position:absolute; top:0; left:-60%;
+    width:40%; height:100%;
+    background:linear-gradient(120deg, transparent, rgba(255,255,255,.55), transparent);
+    transform:skewX(-20deg);
+    animation:shineBtn 3.2s ease-in-out infinite;
+  }
+  @keyframes shineBtn{
+    0%{left:-60%;}
+    45%{left:120%;}
+    100%{left:120%;}
+  }
+  .btn-ghost{
+    background:transparent;
+    color:var(--cream);
+    border:1.5px solid rgba(251,246,251,.55);
+  }
+  .btn-ghost:hover{background:rgba(251,246,251,.1); transform:translateY(-2px);}
+  .btn-outline{
+    background:transparent;
+    color:var(--purple);
+    border:1.5px solid var(--purple);
+  }
+  .btn-outline:hover{background:var(--purple); color:#fff; transform:translateY(-2px);}
+  .btn-sm{padding:10px 20px; font-size:13.5px;}
+
+  /* NAV */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(23,10,32,.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(217,169,78,.18);
+  }
+  nav.wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:78px;
+  }
+  .logo{
+    font-family:'Bodoni Moda', serif;
+    font-size:22px; font-weight:700;
+    color:var(--cream);
+    display:flex; align-items:center; gap:8px;
+  }
+  .logo em{
+    font-style:normal;
+    color:var(--gold-light);
+  }
+  .nav-links{
+    display:flex; gap:34px; align-items:center;
+  }
+  .nav-links a{
+    color:rgba(251,246,251,.82);
+    font-size:14.5px;
+    font-weight:600;
+    letter-spacing:.3px;
+    transition:color .2s ease;
+    position:relative;
+  }
+  .nav-links a:hover{color:var(--gold-light);}
+  .nav-cta{display:flex; align-items:center; gap:16px;}
+  .hamburger{
+    display:none;
+    flex-direction:column; gap:5px;
+    background:none; border:none; cursor:pointer; padding:8px;
+  }
+  .hamburger span{width:24px; height:2px; background:var(--cream); display:block; border-radius:2px;}
+
+  @media(max-width:880px){
+    .nav-links{
+      position:fixed; top:78px; left:0; right:0;
+      background:var(--purple-deep);
+      flex-direction:column; align-items:flex-start;
+      padding:26px 24px; gap:20px;
+      transform:translateY(-130%);
+      transition:transform .35s ease;
+      border-bottom:1px solid rgba(217,169,78,.2);
+    }
+    .nav-links.open{transform:translateY(0);}
+    .hamburger{display:flex;}
+    .nav-cta .btn-primary-desktop{display:none;}
+  }
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(ellipse 700px 500px at 82% 8%, rgba(217,169,78,.20), transparent 60%),
+      radial-gradient(ellipse 900px 600px at 10% 100%, rgba(194,53,116,.25), transparent 60%),
+      linear-gradient(160deg, var(--purple-deep) 0%, var(--purple-dark) 55%, #2E1240 100%);
+    color:var(--cream);
+    padding:100px 0 150px;
+    clip-path:polygon(0 0, 100% 0, 100% 92%, 0 100%);
+  }
+  .hero-inner{
+    display:grid; grid-template-columns:1.1fr .9fr; gap:56px; align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(38px, 5.5vw, 64px);
+    margin-bottom:22px;
+  }
+  .hero p.lede{
+    font-size:18px; color:rgba(251,246,251,.82);
+    max-width:480px; margin-bottom:34px;
+  }
+  .hero-ctas{display:flex; gap:16px; flex-wrap:wrap; margin-bottom:38px;}
+  .hero-trust{
+    display:flex; gap:28px; flex-wrap:wrap;
+  }
+  .hero-trust div{font-size:13px; color:rgba(251,246,251,.65); display:flex; align-items:center; gap:8px;}
+  .hero-trust strong{color:var(--gold-light); font-family:'Bodoni Moda',serif; font-size:20px; display:block;}
+
+  .hero-art{
+    position:relative;
+    aspect-ratio:4/5;
+    border-radius:24px;
+    background:
+      linear-gradient(160deg, rgba(217,169,78,.35), rgba(194,53,116,.25)),
+      repeating-linear-gradient(45deg, rgba(255,255,255,.04) 0 2px, transparent 2px 14px);
+    border:1px solid rgba(217,169,78,.4);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 30px 60px -20px rgba(0,0,0,.55);
+    overflow:hidden;
+  }
+  .hero-art::before{
+    content:"";
+    position:absolute; inset:0;
+    background:linear-gradient(115deg, transparent 40%, rgba(255,255,255,.15) 50%, transparent 60%);
+    animation:shineBtn 4.5s ease-in-out infinite;
+  }
+  .ph-label{
+    text-align:center; color:rgba(251,246,251,.75); z-index:1;
+  }
+  .ph-label .icon{font-size:34px; margin-bottom:10px; display:block;}
+  .ph-label small{display:block; font-size:11.5px; letter-spacing:1.5px; text-transform:uppercase; margin-top:6px; opacity:.6;}
+
+  /* SECTION HEADS */
+  .section-head{max-width:640px; margin-bottom:52px;}
+  .section-head.center{margin-left:auto; margin-right:auto; text-align:center;}
+  .section-head h2{font-size:clamp(28px,3.6vw,42px);}
+  .section-head p{color:var(--ink-soft); font-size:16px; margin-top:14px;}
+
+  /* INTRO STRIP */
+  .intro{
+    padding:70px 0;
+    text-align:center;
+  }
+  .intro p{
+    max-width:720px; margin:0 auto; font-size:19px; color:var(--ink-soft);
+  }
+
+  /* HIGHLIGHTS */
+  .highlights{padding:20px 0 90px;}
+  .grid-4{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:22px;
+  }
+  .h-card{
+    background:#fff;
+    border:1px solid var(--cream-2);
+    border-radius:var(--radius);
+    padding:30px 24px;
+    text-align:left;
+    transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .h-card:hover{transform:translateY(-6px); box-shadow:0 18px 40px -18px rgba(110,37,148,.35); border-color:var(--gold);}
+  .h-card .ic{
+    width:46px; height:46px; border-radius:12px;
+    background:linear-gradient(135deg, var(--purple), var(--magenta));
+    display:flex; align-items:center; justify-content:center;
+    font-size:21px; color:#fff; margin-bottom:16px;
+  }
+  .h-card h4{font-size:18px; margin-bottom:8px; color:var(--ink);}
+  .h-card p{font-size:14px; color:var(--ink-soft);}
+
+  /* WHY CHOOSE US — dark band */
+  .why{
+    background:linear-gradient(135deg, var(--purple-dark), var(--purple-deep));
+    color:var(--cream);
+    padding:90px 0;
+    clip-path:polygon(0 6%, 100% 0, 100% 100%, 0 94%);
+    margin:-40px 0;
+  }
+  .why-inner{padding:60px 0;}
+  .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:30px;}
+  .why-card{
+    padding:8px 4px;
+    border-left:2px solid var(--gold);
+    padding-left:22px;
+  }
+  .why-card h4{font-size:20px; color:var(--gold-light); margin-bottom:10px;}
+  .why-card p{font-size:14.5px; color:rgba(251,246,251,.78);}
+
+  /* CTA BANNER */
+  .cta-banner{
+    padding:110px 0 90px;
+    text-align:center;
+  }
+  .cta-banner h2{font-size:clamp(26px,4vw,38px); margin-bottom:16px;}
+  .cta-banner p{color:var(--ink-soft); margin-bottom:30px; font-size:16px;}
+  .cta-btns{display:flex; gap:16px; justify-content:center; flex-wrap:wrap;}
+
+  /* ABOUT */
+  .about{padding:90px 0; background:var(--cream-2);}
+  .about-grid{
+    display:grid; grid-template-columns:.9fr 1.1fr; gap:60px; align-items:center;
+  }
+  .about-photo{
+    aspect-ratio:1/1.1;
+    border-radius:20px;
+    background:linear-gradient(150deg, var(--purple), var(--magenta) 70%);
+    display:flex; align-items:center; justify-content:center;
+    color:#fff; position:relative; overflow:hidden;
+    box-shadow:0 24px 50px -18px rgba(110,37,148,.45);
+  }
+  .about-photo::after{
+    content:""; position:absolute; inset:0;
+    background:linear-gradient(120deg, transparent 40%, rgba(255,255,255,.18) 50%, transparent 60%);
+    animation:shineBtn 5s ease-in-out infinite;
+  }
+  .values{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:34px;}
+  .value{
+    background:#fff; border-radius:12px; padding:18px 16px;
+    text-align:center; border:1px solid #EADCEA;
+  }
+  .value .num{font-family:'Bodoni Moda',serif; font-size:24px; color:var(--gold); display:block; margin-bottom:6px;}
+  .value h5{font-size:13.5px; letter-spacing:.3px;}
+  .owner-tag{
+    display:inline-flex; align-items:center; gap:10px;
+    background:#fff; border-radius:999px; padding:8px 16px 8px 8px;
+    margin-top:24px; border:1px solid #EADCEA;
+  }
+  .owner-tag .av{
+    width:38px; height:38px; border-radius:50%;
+    background:linear-gradient(135deg, var(--gold), var(--magenta));
+    display:flex; align-items:center; justify-content:center;
+    color:#fff; font-weight:700; font-family:'Bodoni Moda',serif;
+  }
+  .owner-tag span{font-size:13px; color:var(--ink-soft);}
+  .owner-tag strong{display:block; font-size:14.5px; color:var(--ink);}
+
+  /* SERVICES */
+  .services{padding:100px 0;}
+  .svc-tabs{display:flex; gap:12px; justify-content:center; margin-bottom:48px; flex-wrap:wrap;}
+  .svc-tab{
+    padding:9px 20px; border-radius:999px; font-size:13.5px; font-weight:700;
+    border:1.5px solid var(--cream-2); background:#fff; color:var(--ink-soft); cursor:pointer;
+  }
+  .svc-tab.active{background:var(--purple); border-color:var(--purple); color:#fff;}
+  .svc-group{margin-bottom:56px;}
+  .svc-group-title{
+    display:flex; align-items:center; gap:14px; margin-bottom:24px;
+  }
+  .svc-group-title h3{font-size:24px; color:var(--purple);}
+  .svc-group-title .line{flex:1; height:1px; background:linear-gradient(90deg, var(--gold), transparent);}
+  .svc-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  .svc-card{
+    background:#fff; border:1px solid var(--cream-2); border-radius:var(--radius);
+    padding:26px; display:flex; flex-direction:column; gap:14px;
+    transition:box-shadow .25s ease, transform .25s ease;
+  }
+  .svc-card:hover{transform:translateY(-5px); box-shadow:0 20px 45px -20px rgba(110,37,148,.4);}
+  .svc-top{display:flex; justify-content:space-between; align-items:flex-start;}
+  .svc-card h4{font-size:19px;}
+  .svc-price{
+    font-family:'Bodoni Moda',serif; color:var(--magenta); font-weight:600; font-size:15px;
+    white-space:nowrap; margin-left:10px;
+  }
+  .svc-card p{font-size:13.5px; color:var(--ink-soft); flex:1;}
+  .svc-note{
+    text-align:center; font-size:14px; color:var(--ink-soft);
+    background:var(--cream-2); border-radius:12px; padding:16px 20px; margin-top:10px;
+  }
+
+  /* GALLERY */
+  .gallery{padding:20px 0 100px; background:var(--cream-2);}
+  .gallery-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:16px;
+  }
+  .g-item{
+    aspect-ratio:1/1; border-radius:12px; overflow:hidden; position:relative;
+    display:flex; align-items:center; justify-content:center; color:#fff;
+    font-size:13px; text-align:center; padding:12px;
+  }
+  .g-item span{position:relative; z-index:1; opacity:.85;}
+  .g-item::before{content:""; position:absolute; inset:0; opacity:.35; background:
+    repeating-linear-gradient(45deg, rgba(255,255,255,.15) 0 2px, transparent 2px 12px);}
+  .g1{background:linear-gradient(160deg, var(--purple), var(--purple-dark));}
+  .g2{background:linear-gradient(160deg, var(--magenta), #7a1f45);}
+  .g3{background:linear-gradient(160deg, var(--gold), #8a6620);}
+  .g4{background:linear-gradient(160deg, var(--purple-light), var(--purple));}
+  .g5{background:linear-gradient(160deg, #8a6620, var(--purple-dark));}
+  .g6{background:linear-gradient(160deg, var(--magenta), var(--purple));}
+  .g7{background:linear-gradient(160deg, var(--purple), var(--gold));}
+  .g8{background:linear-gradient(160deg, var(--purple-dark), var(--magenta));}
+  .gallery-note{text-align:center; margin-top:28px; font-size:13.5px; color:var(--ink-soft); font-style:italic;}
+
+  /* PRICING */
+  .pricing{padding:100px 0;}
+  .price-list{max-width:720px; margin:0 auto;}
+  .price-row{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:20px 6px; border-bottom:1px dashed #E2D3E2;
+  }
+  .price-row:last-of-type{border-bottom:none;}
+  .price-row h4{font-size:17px; font-weight:600;}
+  .price-row small{display:block; color:var(--ink-soft); font-size:12.5px; margin-top:3px;}
+  .price-row .amt{font-family:'Bodoni Moda',serif; color:var(--purple); font-size:18px; white-space:nowrap; padding-left:20px;}
+  .price-footnote{text-align:center; margin-top:28px; font-size:13.5px; color:var(--ink-soft);}
+
+  /* TESTIMONIALS */
+  .testimonials{padding:100px 0; background:linear-gradient(135deg, var(--purple-dark), var(--purple-deep)); color:var(--cream);}
+  .t-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  .t-card{
+    background:rgba(251,246,251,.06);
+    border:1px solid rgba(217,169,78,.25);
+    border-radius:var(--radius);
+    padding:28px;
+  }
+  .t-stars{color:var(--gold-light); font-size:15px; margin-bottom:14px; letter-spacing:2px;}
+  .t-card p{font-size:14.5px; color:rgba(251,246,251,.85); margin-bottom:20px; font-style:italic;}
+  .t-name{display:flex; align-items:center; gap:10px;}
+  .t-av{width:34px; height:34px; border-radius:50%; background:linear-gradient(135deg, var(--gold), var(--magenta)); flex-shrink:0;}
+  .t-name strong{font-size:13.5px; display:block;}
+  .t-name span{font-size:11.5px; color:var(--gold-light); text-transform:uppercase; letter-spacing:1px;}
+  .t-flag{font-size:10.5px; color:rgba(251,246,251,.45); margin-top:14px; letter-spacing:.5px;}
+
+  /* CONTACT */
+  .contact{padding:100px 0;}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:50px;}
+  .c-info h3{font-size:22px; margin-bottom:20px; color:var(--purple);}
+  .c-row{display:flex; gap:14px; margin-bottom:20px; align-items:flex-start;}
+  .c-ic{
+    width:42px; height:42px; border-radius:10px; flex-shrink:0;
+    background:var(--cream-2); display:flex; align-items:center; justify-content:center; font-size:18px;
+  }
+  .c-row strong{display:block; font-size:14.5px;}
+  .c-row span{font-size:13.5px; color:var(--ink-soft);}
+  .map-ph{
+    margin-top:26px; aspect-ratio:16/9; border-radius:14px;
+    background:
+      linear-gradient(150deg, rgba(110,37,148,.15), rgba(194,53,116,.15)),
+      repeating-linear-gradient(0deg, #E2D3E2 0 1px, transparent 1px 22px),
+      repeating-linear-gradient(90deg, #E2D3E2 0 1px, transparent 1px 22px);
+    background-color:#F6EFF6;
+    display:flex; align-items:center; justify-content:center;
+    border:1px solid #E2D3E2; color:var(--ink-soft); font-size:13px; text-align:center;
+  }
+  .form-card{
+    background:#fff; border:1px solid var(--cream-2); border-radius:var(--radius);
+    padding:34px;
+  }
+  .form-card h3{font-size:20px; margin-bottom:6px; color:var(--purple);}
+  .form-card p.sub{font-size:13.5px; color:var(--ink-soft); margin-bottom:24px;}
+  .field{margin-bottom:16px;}
+  .field label{display:block; font-size:13px; font-weight:700; margin-bottom:6px; color:var(--ink);}
+  .field input, .field select, .field textarea{
+    width:100%; padding:12px 14px; border-radius:10px; border:1.5px solid var(--cream-2);
+    font-family:'Manrope', sans-serif; font-size:14px; background:var(--cream);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{outline:2px solid var(--purple); border-color:var(--purple);}
+  .form-card .btn{width:100%; justify-content:center; margin-top:6px;}
+
+  /* FOOTER */
+  footer{
+    background:var(--purple-deep); color:rgba(251,246,251,.75);
+    padding:60px 0 26px;
+  }
+  .foot-grid{display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:40px; margin-bottom:40px;}
+  .foot-logo{font-family:'Bodoni Moda',serif; font-size:22px; color:var(--cream); margin-bottom:12px;}
+  .foot-logo em{font-style:normal; color:var(--gold-light);}
+  footer p.small{font-size:13.5px; line-height:1.7;}
+  footer h5{font-size:13px; letter-spacing:1px; text-transform:uppercase; color:var(--gold-light); margin-bottom:16px;}
+  footer ul li{margin-bottom:10px; font-size:13.5px;}
+  footer ul li a:hover{color:var(--gold-light);}
+  .socials{display:flex; gap:10px; margin-top:16px;}
+  .socials a{
+    width:36px; height:36px; border-radius:50%; border:1px solid rgba(217,169,78,.35);
+    display:flex; align-items:center; justify-content:center; font-size:14px;
+  }
+  .socials a:hover{background:var(--gold); color:var(--purple-deep);}
+  .foot-bottom{
+    border-top:1px solid rgba(251,246,251,.12); padding-top:22px;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    font-size:12.5px; color:rgba(251,246,251,.5);
+  }
+
+  /* FLOATING WHATSAPP */
+  .float-wa{
+    position:fixed; bottom:24px; right:24px; z-index:200;
+    width:58px; height:58px; border-radius:50%;
+    background:linear-gradient(135deg, #25D366, #1DA851);
+    display:flex; align-items:center; justify-content:center;
+    color:#fff; font-size:26px;
+    box-shadow:0 12px 28px -8px rgba(37,211,102,.6);
+    animation:pulseWa 2.6s ease-in-out infinite;
+  }
+  @keyframes pulseWa{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.07);}
+  }
+  @media (prefers-reduced-motion: reduce){ .float-wa{animation:none;} }
+
+  /* RESPONSIVE */
+  @media(max-width:980px){
+    .hero-inner{grid-template-columns:1fr;}
+    .hero-art{max-width:420px; margin:0 auto;}
+    .grid-4{grid-template-columns:repeat(2,1fr);}
+    .grid-3{grid-template-columns:1fr; gap:26px;}
+    .about-grid{grid-template-columns:1fr;}
+    .svc-grid{grid-template-columns:repeat(2,1fr);}
+    .gallery-grid{grid-template-columns:repeat(3,1fr);}
+    .t-grid{grid-template-columns:1fr; gap:20px;}
+    .contact-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media(max-width:600px){
+    .grid-4{grid-template-columns:1fr;}
+    .svc-grid{grid-template-columns:1fr;}
+    .gallery-grid{grid-template-columns:repeat(2,1fr);}
+    .values{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero{padding:80px 0 120px;}
+    .price-row{flex-direction:column; align-items:flex-start; gap:4px;}
+    .price-row .amt{padding-left:0;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#home" class="logo">Meelayo <em>Beauty Concept</em></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="mobile-only"><a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20an%20appointment" class="btn btn-primary btn-sm">Book Now</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20an%20appointment" class="btn btn-primary btn-sm nav-cta-desktop btn-primary-desktop">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">Unisex Salon &amp; Spa · Ibadan</span>
+      <h1>Where Every Cut Is <span class="shine-text">Sharp</span>, For Him &amp; Her</h1>
+      <p class="lede">Meelayo Beauty Concept brings affordable haircuts, styling, braiding, manicure and pedicure to one warm, welcoming space in Ibadan — no need to visit separate shops for the whole family.</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20an%20appointment" class="btn btn-primary">💬 Book on WhatsApp</a>
+        <a href="#services" class="btn btn-ghost">View Services</a>
+      </div>
+      <div class="hero-trust">
+        <div><div><strong>2-in-1</strong>Salon &amp; Spa, One Roof</div></div>
+        <div><div><strong>Him &amp; Her</strong>Every Chair, Every Client</div></div>
+        <div><div><strong>₦1,500+</strong>Affordable Pricing</div></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="ph-label">
+        <span class="icon">✂️</span>
+        Studio &amp; Styling Photo
+        <small>[Placeholder — owner to add real photo]</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO STRIP -->
+<section class="intro">
+  <div class="wrap">
+    <p>Meelayo Beauty Concept is a proudly Ibadan-based unisex salon and spa, built on one simple idea: everyone deserves clean, quality grooming without the high price tag. Whether it's a fresh haircut, a new style, or a relaxing manicure and pedicure, you're always welcome here — man or woman, no appointment too small.</p>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="highlights">
+  <div class="wrap grid-4">
+    <div class="h-card">
+      <div class="ic">✂️</div>
+      <h4>Haircuts &amp; Styling</h4>
+      <p>Sharp, clean cuts and grooming for men, done with care and precision.</p>
+    </div>
+    <div class="h-card">
+      <div class="ic">💇🏽‍♀️</div>
+      <h4>Braiding &amp; Weaving</h4>
+      <p>Styling, braiding, weaving and relaxing for women, tailored to you.</p>
+    </div>
+    <div class="h-card">
+      <div class="ic">💅</div>
+      <h4>Manicure</h4>
+      <p>Neat, relaxing hand care that leaves your nails looking their best.</p>
+    </div>
+    <div class="h-card">
+      <div class="ic">🦶</div>
+      <h4>Pedicure</h4>
+      <p>Soothing foot care to help you sit back, relax, and step out fresh.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why">
+  <div class="wrap why-inner">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--gold-light)">Why Meelayo</span>
+      <h2 style="color:var(--cream)">Built Around You</h2>
+    </div>
+    <div class="grid-3">
+      <div class="why-card">
+        <h4>Unisex, One Stop</h4>
+        <p>Bring the whole family — men, women, everyone finds their service under one roof, no need to shop around.</p>
+      </div>
+      <div class="why-card">
+        <h4>Honestly Affordable</h4>
+        <p>Fair, transparent pricing with no surprise charges, so quality grooming stays within reach.</p>
+      </div>
+      <div class="why-card">
+        <h4>Clean &amp; Welcoming</h4>
+        <p>A tidy, comfortable space where you can relax, whether you're in for five minutes or an hour.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="wrap">
+    <h2>Ready to Look and Feel Your Best?</h2>
+    <p>Message us on WhatsApp or give us a call — booking takes less than a minute.</p>
+    <div class="cta-btns">
+      <a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20an%20appointment" class="btn btn-primary">💬 Chat on WhatsApp</a>
+      <a href="tel:07049278948" class="btn btn-outline">📞 Call 0704 927 8948</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="about-photo">
+        <div class="ph-label">
+          <span class="icon">👩🏽</span>
+          Owner Photo
+          <small>[Placeholder]</small>
+        </div>
+      </div>
+      <div class="owner-tag">
+        <div class="av">A</div>
+        <div>
+          <strong>Akinwande Faith Oluwafunmilayo</strong>
+          <span>Founder, Meelayo Beauty Concept</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">Our Story</span>
+      <h2 style="font-size:clamp(26px,3.6vw,36px); margin-bottom:18px;">Started With a Simple Goal</h2>
+      <p style="color:var(--ink-soft); font-size:16px; margin-bottom:16px;">Meelayo Beauty Concept was founded by Akinwande Faith Oluwafunmilayo with a clear mission: give men and women in Ibadan a place to get quality hair and beauty care without stress or high cost. What started as a small idea is growing into a warm neighbourhood salon and spa built on trust, hygiene, and genuine care for every client who walks in.</p>
+      <p style="color:var(--ink-soft); font-size:16px;">We're proud to be unisex from day one — because good grooming shouldn't be split by gender, and neither should good service.</p>
+      <div class="values">
+        <div class="value"><span class="num">01</span><h5>Hygiene First</h5></div>
+        <div class="value"><span class="num">02</span><h5>Fair Pricing</h5></div>
+        <div class="value"><span class="num">03</span><h5>Quality Service</h5></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">What We Offer</span>
+      <h2>Services For Him &amp; Her</h2>
+      <p>Simple, honest pricing — every service booked directly on WhatsApp, no forms, no stress.</p>
+    </div>
+
+    <div class="svc-group">
+      <div class="svc-group-title"><h3>Hair &amp; Grooming — Men</h3><div class="line"></div></div>
+      <div class="svc-grid">
+        <div class="svc-card">
+          <div class="svc-top"><h4>Haircut &amp; Shave</h4><span class="svc-price">₦1,500–₦2,500</span></div>
+          <p>Sharp, clean fades and cuts, finished with a smooth shave on request.</p>
+          <a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20a%20haircut" class="btn btn-outline btn-sm">Book This</a>
+        </div>
+        <div class="svc-card">
+          <div class="svc-top"><h4>Beard Grooming</h4><span class="svc-price">₦1,500–₦2,000</span></div>
+          <p>Shape-ups, trims, and beard care to keep your look sharp between cuts.</p>
+          <a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20beard%20grooming" class="btn btn-outline btn-sm">Book This</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-group">
+      <div class="svc-group-title"><h3>Hair &amp; Styling — Women</h3><div class="line"></div></div>
+      <div class="svc-grid">
+        <div class="svc-card">
+          <div class="svc-top"><h4>Hairstyling</h4><span class="svc-price">₦2,500–₦5,000</span></div>
+          <p>Everyday styling and special-occasion looks, tailored to your hair type.</p>
+          <a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20hairstyling" class="btn btn-outline btn-sm">Book This</a>
+        </div>
+        <div class="svc-card">
+          <div class="svc-top"><h4>Braiding &amp; Weaving</h4><span class="svc-price">₦2,500–₦5,000</span></div>
+          <p>Neat, long-lasting braids and weaves done with a gentle hand.</p>
+          <a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20braiding" class="btn btn-outline btn-sm">Book This</a>
+        </div>
+        <div class="svc-card">
+          <div class="svc-top"><h4>Relaxing</h4><span class="svc-price">₦2,500–₦5,000</span></div>
+          <p>Gentle relaxer treatments for smooth, manageable hair.</p>
+          <a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20a%20relaxer%20treatment" class="btn btn-outline btn-sm">Book This</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="svc-group">
+      <div class="svc-group-title"><h3>Spa — Him &amp; Her</h3><div class="line"></div></div>
+      <div class="svc-grid">
+        <div class="svc-card">
+          <div class="svc-top"><h4>Manicure</h4><span class="svc-price">₦2,000–₦3,000</span></div>
+          <p>Neat, relaxing hand and nail care for a polished finish.</p>
+          <a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20a%20manicure" class="btn btn-outline btn-sm">Book This</a>
+        </div>
+        <div class="svc-card">
+          <div class="svc-top"><h4>Pedicure</h4><span class="svc-price">₦2,500–₦4,000</span></div>
+          <p>Soothing foot care that leaves you refreshed from the ground up.</p>
+          <a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20a%20pedicure" class="btn btn-outline btn-sm">Book This</a>
+        </div>
+      </div>
+      <p class="svc-note">✨ Spa services currently include manicure &amp; pedicure — facials and massage are coming soon as we grow.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Our Work</span>
+      <h2>A Glimpse of Meelayo</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-item g1"><span>Fade Haircut</span></div>
+      <div class="g-item g2"><span>Braided Style</span></div>
+      <div class="g-item g3"><span>Manicure Set</span></div>
+      <div class="g-item g4"><span>Beard Trim</span></div>
+      <div class="g-item g5"><span>Pedicure</span></div>
+      <div class="g-item g6"><span>Weave Install</span></div>
+      <div class="g-item g7"><span>Studio Interior</span></div>
+      <div class="g-item g8"><span>Relaxer Finish</span></div>
+    </div>
+    <p class="gallery-note">Real client photos coming soon — the above are placeholder tiles ready to be swapped in.</p>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Simple Pricing</span>
+      <h2>No Hidden Charges</h2>
+    </div>
+    <div class="price-list">
+      <div class="price-row">
+        <div><h4>Haircut / Shave (Male)</h4><small>Includes basic shape-up</small></div>
+        <div class="amt">₦1,500 – ₦2,500</div>
+      </div>
+      <div class="price-row">
+        <div><h4>Hairstyling (Female)</h4><small>Everyday &amp; occasion styles</small></div>
+        <div class="amt">₦2,500 – ₦5,000</div>
+      </div>
+      <div class="price-row">
+        <div><h4>Manicure</h4><small>Hand &amp; nail care</small></div>
+        <div class="amt">₦2,000 – ₦3,000</div>
+      </div>
+      <div class="price-row">
+        <div><h4>Pedicure</h4><small>Foot &amp; nail care</small></div>
+        <div class="amt">₦2,500 – ₦4,000</div>
+      </div>
+    </div>
+    <p class="price-footnote">Prices may vary slightly depending on style or complexity — message us for an exact quote.</p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow" style="color:var(--gold-light)">Kind Words</span>
+      <h2 style="color:var(--cream)">What Clients Say</h2>
+    </div>
+    <div class="t-grid">
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"Friendly service and my haircut was neat and sharp. Will definitely come back."</p>
+        <div class="t-name"><div class="t-av"></div><div><strong>Sample Client</strong><span>Ibadan</span></div></div>
+        <div class="t-flag">[Placeholder testimonial — replace with a real review]</div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"Loved that I could get my hair and nails done in one visit. So convenient."</p>
+        <div class="t-name"><div class="t-av"></div><div><strong>Sample Client</strong><span>Ibadan</span></div></div>
+        <div class="t-flag">[Placeholder testimonial — replace with a real review]</div>
+      </div>
+      <div class="t-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"Clean space, affordable prices, and the staff made me feel welcome."</p>
+        <div class="t-name"><div class="t-av"></div><div><strong>Sample Client</strong><span>Ibadan</span></div></div>
+        <div class="t-flag">[Placeholder testimonial — replace with a real review]</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Book Your Visit</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="c-info">
+        <h3>Contact Details</h3>
+        <div class="c-row">
+          <div class="c-ic">📍</div>
+          <div><strong>Address</strong><span>[Insert exact shop address], Ibadan, Oyo State</span></div>
+        </div>
+        <div class="c-row">
+          <div class="c-ic">📞</div>
+          <div><strong>Phone / WhatsApp</strong><span>0704 927 8948</span></div>
+        </div>
+        <div class="c-row">
+          <div class="c-ic">✉️</div>
+          <div><strong>Email</strong><span>faithakinwande2019@gmail.com</span></div>
+        </div>
+        <div class="c-row">
+          <div class="c-ic">🕐</div>
+          <div><strong>Opening Hours</strong><span>Mon – Sat, 8:00am – 7:00pm (editable)</span></div>
+        </div>
+        <div class="map-ph">📍 Map preview — pin will show once exact shop address is confirmed</div>
+      </div>
+      <div class="form-card">
+        <h3>Send a Quick Message</h3>
+        <p class="sub">Prefer not to WhatsApp right away? Send your details and we'll reach out.</p>
+        <form action="mailto:faithakinwande2019@gmail.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+          </div>
+          <div class="field">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option>Haircut / Shave</option>
+              <option>Hairstyling</option>
+              <option>Braiding / Weaving</option>
+              <option>Manicure</option>
+              <option>Pedicure</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us what you need..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">Meelayo <em>Beauty Concept</em></div>
+        <p class="small">A unisex hair salon &amp; spa in Ibadan, Oyo State — affordable, welcoming grooming for him and her, all under one roof.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="https://wa.me/2347049278948" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li>📞 0704 927 8948</li>
+          <li>✉️ faithakinwande2019@gmail.com</li>
+          <li>📍 Ibadan, Oyo State</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Meelayo Beauty Concept. All rights reserved.</span>
+      <span>Founded by Akinwande Faith Oluwafunmilayo</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/2347049278948?text=Hi%2C%20I%27d%20like%20to%20book%20an%20appointment" class="float-wa" aria-label="Chat on WhatsApp">💬</a>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', isOpen);
+  });
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
+
+</body>
+</html>
